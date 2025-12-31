@@ -1,0 +1,75 @@
+/* DO NOT TOUCH BODY BACKGROUND */
+body {
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* MAIN CONTAINER */
+.about-container {
+    width: 55%;
+    margin: 20px auto;
+    background: rgba(249, 251, 255, 0.92); /* semi-transparent */
+    backdrop-filter: blur(6px);            /* glass effect */
+    -webkit-backdrop-filter: blur(6px);
+    padding: 20px 26px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+
+/* MAIN HEADING */
+.about-title {
+    text-align: center;
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* DESCRIPTION */
+.about-desc {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 22px;
+}
+
+/* SECTION HEADING */
+.section-title {
+    font-size: 22px;
+    color: #1f4fd8;
+    margin-bottom: 12px;
+}
+
+/* TECHNOLOGY LIST */
+/* TECHNOLOGY LIST → BULLET POINTS */
+.tech-list {
+    list-style-type: disc;   /* enable bullet points */
+    padding-left: 20px;
+    margin-bottom: 22px;
+}
+
+.tech-list li {
+    background: none;        /* remove box */
+    border: none;            /* remove blue line */
+    padding: 6px 0;
+    margin-bottom: 4px;
+    font-size: 15px;
+    color: #333;
+}
+
+
+/* FOOTER TEXT */
+.about-footer {
+    background-color: #eef3ff;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #333;
+}
+
+/* MOBILE FIX */
+@media (max-width: 768px) {
+    .about-container {
+        width: 92%;
+        padding: 18px;
+    }
+}
